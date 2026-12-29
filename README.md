@@ -20,6 +20,6 @@ This project is an **interactive dashboard** created using **Excel Dashboard**  
 If you're interested in **data analysis and dashboard development**, feel free to suggest improvements or share your ideas! 😃  
 
 ## 📬 Contact  
-📧 **Email:** your-email@example.com  
-🔗 **LinkedIn:** [Your LinkedIn Profile](www.linkedin.com/in/abdullah-mansour-9607172b9)
-🛠️ **GitHub:** [Your GitHub Profile](https://github.com/Abdullahmansour2025)  
+📧 **Email:** abdullah.mansour.gaber@gmail.com
+🔗 **LinkedIn:** [ LinkedIn ](www.linkedin.com/in/abdullah-mansour-9607172b9)
+🛠️ **GitHub:** [ GitHub ](https://github.com/Abdullahmansour2025)  

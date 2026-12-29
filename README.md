@@ -1,7 +1,7 @@
 # ☕ Coffee Sales Dashboard  
 
 ## 📊 Overview  
-This project is an **interactive dashboard** created using **Excel Dashboard**  designed to analyze coffee sales data based on:  
+This project is an interactive Excel dashboard built to analyse coffee sales data by:  
 - **Total sales over time** 📅  
 - **Sales by coffee type** ☕  
 - **Sales by country** 🌍  
@@ -20,5 +20,5 @@ If you're interested in **data analysis and dashboard development**, feel free t
 
 ## 📬 Contact  
 📧 **Email:** abdullah.mansour.gaber@gmail.com
-🔗 **LinkedIn:** [ LinkedIn ](www.linkedin.com/in/abdullah-mansour-9607172b9)
+🔗 **LinkedIn:** [ LinkedIn ](https://www.linkedin.com/in/abdullah-mansour-9607172b9/)
 🛠️ **GitHub:** [ GitHub ](https://github.com/Abdullahmansour2025)  
